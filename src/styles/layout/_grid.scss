@@ -1,3 +1,5 @@
+@use '../abstracts/variables' as *;
+
 .grid {
   display: grid;
   justify-content: center;

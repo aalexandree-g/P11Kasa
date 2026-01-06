@@ -1,3 +1,5 @@
+@use '../abstracts/variables' as *;
+
 .collapse-container {
   display: flex;
   justify-content: space-between;
